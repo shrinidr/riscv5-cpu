@@ -1,0 +1,48 @@
+=============== Lab 4 CPU (Rushil Kulkarni) - lab5_sort.hex =================
+instructions retired : 376
+cycles               : 1595
+execution time       : 15950 ns at 100 MHz
+AXI instr fetches    : 376
+AXI data reads       : 79
+AXI R beats          : 455
+AXI writes AW/W/B    : 34 / 34 / 34
+bus-busy cycles      : 1012
+branches tot/taken   : 128 / 63
+loads / stores       : 79 / 34
+error flag           : 0   final PC: 0x000000c8
+
+=============== Lab 4 CPU (Rushil Kulkarni) - lab4_binary.hex ==============
+instructions retired : 102
+cycles               : 320
+execution time       : 3200 ns at 100 MHz
+AXI instr fetches    : 102
+AXI data reads       : 2
+AXI R beats          : 104
+AXI writes AW/W/B    : 2 / 2 / 2
+bus-busy cycles      : 214
+branches tot/taken   : 2 / 2
+loads / stores       : 2 / 2
+error flag           : 0   final PC: 0x0000019c
+
+=============== Lab 4 CPU (Rushil Kulkarni) - lab3_binary.hex ==============
+instructions retired : 89    (88 real instructions + the word fetched past the end at 0x160)
+cycles               : 267
+execution time       : 2670 ns at 100 MHz
+AXI instr fetches    : 89
+AXI data reads       : 0
+AXI R beats          : 89
+AXI writes AW/W/B    : 0 / 0 / 0
+bus-busy cycles      : 178
+branches tot/taken   : 0 / 0
+loads / stores       : 0 / 0
+error flag           : 1   final PC: 0x00000160   (lab3_binary has no ebreak)
+
+================ PicoRV32 - lab5_sort.hex =================
+instructions retired : 376
+cycles               : 2139
+execution time       : 21380 ns at 100 MHz
+AXI instr fetches    : 440
+AXI data reads       : 79
+AXI R beats          : 518
+AXI writes AW/W/B    : 34 / 34 / 34
+bus-busy cycles      : 1139
